@@ -1,0 +1,6 @@
+# Local tooling
+.claude/
+.DS_Store
+
+# The CV has a phone number on it. Delete the next line if you want the PDF published with the site.
+Resume_*.pdf
